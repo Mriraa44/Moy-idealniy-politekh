@@ -1,0 +1,57 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Схема компонентов" id="schema1">
+    <mxGraphModel dx="2592" dy="596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="exe" value="MergeSortVisualiser.exe&lt;br&gt;исполняемый файл" style="shape=module;align=center;spacingLeft=20;jettyWidth=16;jettyHeight=10;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="200" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="Source.cpp&lt;br&gt;точка входа main(), код программы" style="shape=module;align=center;spacingLeft=20;jettyWidth=16;jettyHeight=10;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="200" y="290" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="libs" value="Библиотеки&lt;br&gt;SFML, windows.h, htmlhelp.lib" style="shape=module;align=center;spacingLeft=20;jettyWidth=16;jettyHeight=10;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="440" y="290" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="font" value="fonts/arial.ttf&lt;br&gt;шрифт" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="-20" y="270" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ico" value="icons/sorting.ico&lt;br&gt;иконка окна" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="-20" y="340" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="chm" value="help.chm&lt;br&gt;справка (О программе)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="460" y="420" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="html=1;dashed=1;endArrow=open;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="exe" target="1rJZSYddyeM6An7uMtgh-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" style="html=1;dashed=1;endArrow=open;endSize=8;" parent="1" source="main" target="libs" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="html=1;dashed=1;endArrow=open;endSize=8;" parent="1" source="main" target="font" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" style="html=1;dashed=1;endArrow=open;endSize=8;" parent="1" source="main" target="ico" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" style="html=1;dashed=1;endArrow=open;endSize=8;exitX=1;exitY=1;exitDx=0;exitDy=0;" parent="1" source="main" target="chm" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="610" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1rJZSYddyeM6An7uMtgh-1" value="MergeSortVisualiser.vcxproj&lt;div&gt;файл проекта&lt;/div&gt;" style="shape=module;align=center;spacingLeft=20;jettyWidth=16;jettyHeight=10;html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="200" y="140" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1rJZSYddyeM6An7uMtgh-2" style="html=1;dashed=1;endArrow=open;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="1rJZSYddyeM6An7uMtgh-1" target="main" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="200" as="sourcePoint" />
+            <mxPoint x="680" y="260" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
